@@ -5,4 +5,20 @@ public class Produto {
 	private float preco;
 	
 	
+	
+	public Produto() {
+		
+	}
+	
+	public Produto (int cod, String nome_produto) {
+		
+		this.cod = cod;
+		this.nome_produto = nome_produto;
+		
+	};
+	
+	public void setcod() {
+		
+	}
+	
 }
